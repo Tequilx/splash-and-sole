@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Splash&Sole-designPage</title>
+
+    <!-- link favicon -->
+    <link rel="shortcut icon" href="img/logo-icon.png" type="image/x-icon">
+
+    <!-- link css -->
+    <link rel="stylesheet" href="design-style.css">
+
+    <!-- link font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&family=Pacifico&family=Rubik+Dirt&display=swap" rel="stylesheet">
+
+    <!-- link font-awesome -->
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css'/>
+
+    <!-- link boxicon -->
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="nav-bar">
+            <div class="navbar-container">
+                <div class="nav-bar-left">
+                    <a href="index.html"><img src="img/new-ver-logo12.png" alt=""></a>
+                </div>
+                <div class="nav-bar-center">
+                    <div class="nav-menu" data-dropdown="all">
+                        <h3 class="active">หน้าร้าน</h3>
+                        <i class='bxr  bx-caret-down'  ></i>
+                        <div class="dropdown">
+                            <a href="#">สินค้าทั้งหมด</a>
+                            <a href="design.html">ออกแบบ</a>
+                            <a href="#">คอลเลคชัน</a>
+                            <a href="#">โปรโมชัน</a>
+                        </div>
+                    </div>
+                    <div class="nav-menu" data-dropdown="design">
+                        <h3>เกี่ยวกับเรา</h3>
+                        <i class='bxr  bx-caret-down'  ></i> 
+                        <div class="dropdown">
+                            <a href="#">เรื่องราว</a>
+                            <a href="#">วัสดุ, วิธีการผลิต</a>
+                            <a href="#">แรงบันดาลใจ</a>
+                        </div>
+                    </div>
+                    <div class="nav-menu" data-dropdown="about">
+                        <h3>ช่วยเหลือ</h3>
+                        <i class='bxr  bx-caret-down'  ></i> 
+                        <div class="dropdown">
+                            <a href="#">วิธีการสั่งซื้อ</a>
+                            <a href="#">วิธีการออกแบบ</a>
+                            <a href="#">ตารางไซส์</a>
+                            <a href="#">การจัดส่ง/คืนสินค้า</a>
+                            <a href="#">คำถามที่พบบ่อย</a>
+                            <a href="#">ติดต่อเรา</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-bar-right">
+                    <div class="nav-icon">
+                        <i class="fa-solid fa-magnifying-glass" id="search-toggle"></i>
+                        <i class="fa-regular fa-heart"></i>
+                        <i class="fa-solid fa-user" id="profile-toggle"></i>
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+                </div>
+                <div id="search-box" class="slide-box">
+                    <input type="text" placeholder="ค้นหา..." id="search-input">
+                    <button id="search-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+
+                <div id="profile-box" class="slide-box">
+                    <div class="login-container">
+                        <h2>เข้าสู่ระบบ</h2>
+                        <div class="tab-container">
+                            <button class="tab active" id="login-tab">เข้าสู่ระบบ</button>
+                            <button class="tab" id="signup-tab">สมัครบัญชี</button>
+                        </div>
+
+                        <form id="login-form" class="form active">
+                            <input type="email" placeholder="อีเมล" required>
+                            <input type="password" placeholder="รหัสผ่าน" required>
+                            <a href="#" class="forgot">ลืมรหัสผ่าน?</a>
+                            <button type="submit" class="btn">เข้าสู่ระบบ</button>
+                            <p class="bottom-text">ยังไม่มีบัญชี<a href="#" id="to-signup">สมัครบัญชี</a></p>
+                        </form>
+
+                        <form id="signup-form" class="form">
+                            <input type="text" placeholder="ชื่อผู้ใช้" required>
+                            <input type="email" placeholder="อีเมล" required>
+                            <input type="password" placeholder="รหัสผ่าน" required>
+                            <button type="submit" class="btn">สมัครบัญชี</button>
+                            <p class="bottom-text">มีบัญชีอยู่แล้ว? <a href="#" id="to-login">เข้าสู่ระบบ</a></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- header nav-bar -->
+
+        <div class="title-container">
+            <h1>CUSTOM SNEAKER CANVAS</h1>
+            <div class="title-pattern"></div>
+        </div>
+        <!-- title -->
+
+        <section id="shoe-selection">
+            <h1>เลือกประเภทรองเท้าที่คุณต้องการออกแบบ</h1>
+            <div class="shoe-container">
+                <div class="shoe-card" data-type="low-top">
+                    <img src="img/shoe-low-top.png" alt="Low Top Sneakers">
+                    <p>Low Top</p>
+                </div>
+                <div class="shoe-card" data-type="high-top">
+                    <img src="img/shoe-high-top.png" alt="High Top Sneakers">
+                    <p>High Top</p>
+                </div>
+                <div class="shoe-card shoe-card-ex" data-type="slip-on">
+                    <img src="img/shoe-slip-on.png" alt="Slip On Sneakers">
+                    <p>Slip On</p>
+                </div>
+            </div>
+            <button id="confirm-btn">ออกแบบเลย</button>
+        </section>
+
+        <div class="canvas-section" id="canvas-section">
+            <div class="bg-toolbar">
+                <div class="toolbar-container">
+                    <h2>TOOLS</h2>
+                    <div class="tools-container">
+
+                        <div class="pick-tool-container">
+                            <div class="pick-tool hand">
+                                <i class="fa-solid fa-hand" data-tool="hand"></i>
+                            </div>
+                            <i class='bxr  bx-caret-right'></i> 
+                        </div>
+
+                        <div class="pick-tool-container">
+                            <div class="pick-tool pen" data-tool="pen">
+                                <i class="fa-solid fa-pen"></i>
+                            </div>
+                            <i class='bxr  bx-caret-right'></i> 
+                        </div>
+
+                        <div class="pick-tool-container">
+                            <div class="pick-tool brush" data-tool="brush">
+                                <i class="fa-solid fa-paintbrush"></i>
+                            </div>
+                            <i class='bxr  bx-caret-right'></i> 
+                        </div>
+
+                        <div class="pick-tool-container">
+                            <div class="pick-tool eraser" data-tool="eraser">
+                                <i class="fa-solid fa-eraser"></i>
+                            </div>
+                            <i class='bxr  bx-caret-right'></i> 
+                        </div>
+
+                        <div class="pick-tool-container">
+                            <div class="pick-tool pallete" data-tool="palette">
+                                <i class="fa-solid fa-palette"></i>
+                            </div>
+                            <i class='bxr  bx-caret-right'></i> 
+                        </div>
+
+                        <div class="pick-tool-container">
+                            <div class="pick-tool text" data-tool="text">
+                                <i class="fa-solid fa-t"></i>
+                            </div>
+                            <i class='bxr  bx-caret-right'></i> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="workspace-container">
+                <div class="top-content">
+                    <div class="change-shoe">
+                        <i class="fa-solid fa-share"></i>
+                        <a href="#shoe-selection" id="back-link"><h3>เลือกแบบรองเท้าใหม่</h3></a>
+                    </div>
+                    <div class="top-right-content">
+                        <div class="change-color">
+                        <div class="color color1"></div>
+                        <div class="color color2"></div>
+                        <div class="color color3"></div>
+                        <div class="color color4"></div>
+                        <div class="other">
+                            <i class="fa-solid fa-circle-question"></i>
+                        </div>
+                    </div>
+                        <div class="watch-video">
+                        <button>
+                            <i class="fa-solid fa-circle-play"></i>
+                            <h3>ดูวิดิโอแนะนำ</h3>
+                        </button>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="side" value="left-right">
+                            <span>ข้างซ้ายและขวาเหมือนกัน</span>
+                        </label>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="main-row">
+                    <div class="canvas-content" >
+                        <div class="left-foot">
+                            <div class="top">
+                                <h4>LEFT FOOT</h4>
+                                <i class="fa-solid fa-trash"></i>
+                            </div>
+                            <canvas id="leftCanvas" class="canvas">
+                                <i class="fa-solid fa-expand"></i>
+                            </canvas>
+                        </div>
+
+                        <div class="right-foot">
+                            <div class="top">
+                                <h4>RIGHT FOOT</h4>
+                                <i class="fa-solid fa-trash"></i>
+                            </div>
+                            <canvas id="rightCanvas" class="canvas">
+                                <i class="fa-solid fa-expand"></i>
+                            </canvas>
+                        </div>
+                    </div>
+
+                    <div class="preview-container">
+                        <div class="shoe-preview">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                            <div class="slide-wrapper">
+                                <img src="img/shoe-preview-left.png" class="slide left">
+                                <canvas id="previewLeft"></canvas>
+                                <p class="slide-text">Left Foot</p>
+                            </div>
+                            <div class="slide-wrapper">
+                                <img src="img/shoe-preview-right.png" class="slide right">
+                                <canvas id="previewRight"></canvas>
+                                <p class="slide-text">Right Foot</p>
+                            </div>
+
+                            <div class="slide-arrow">
+                                <i class="fa-solid fa-circle-arrow-left" id="prev"></i>
+                                <i class="fa-solid fa-circle-arrow-right" id="next"></i>
+                            </div>
+                        </div>
+                        <div class="side-bar">
+                            <div class="side-bar-container">
+                                <div class="product-summary">
+                                    <h3>สรุปรายละเอียดสินค้า</h3>
+                                    <ul>
+                                        <li><strong>รุ่น:</strong> Classic Sneaker</li>
+                                        <li><strong>สีหลัก:</strong> ขาว</li>
+                                        <li><strong>ข้าง:</strong> ซ้าย–ขวาเหมือนกัน</li>
+                                        <li><strong>พื้นรองเท้า:</strong> สีน้ำตาลอ่อน</li>
+                                        <li><strong>วัสดุ:</strong> หนังสังเคราะห์</li>
+                                        <li><strong>ราคา:</strong> <span class="price">2,699 บาท</span></li>
+                                    </ul>
+
+                                    <!-- ส่วนเลือกจำนวนสินค้า -->
+                                    <div class="quantity-control-container">
+                                        <h2>เพิ่มจำนวนสินค้า:</h2>
+                                        <div class="quantity-control">
+                                            <button class="qty-btn">-</button>
+                                            <input type="number" value="1" min="1" class="qty-input">
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="side-bar-save-share">
+                                    <button>สั่งซื้อ</button>
+                                    <i class="fa-solid fa-download" id="download-btn"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="element-container" id="show"> 
+                        <div class="sticker-set">
+                                <img src="img/mingcute_emoji-fill.png" alt="">
+                                <img src="img/fluent_animal-paw-print-16-filled.png" alt="">
+                                <img src="img/fluent_food-16-filled.png" alt="">
+                                <img src="img/material-symbols_nature-rounded.png" alt="">
+                                <img src="img/tabler_bulb-filled.png" alt="">
+                                <img src="img/fluent_vehicle-bicycle-24-filled.png" alt="">
+                                <img src="img/material-symbols_flag-rounded.png" alt="">
+                                <img src="img/fluent_sparkle-28-filled.png" alt="">
+                        </div>
+                        <div class="all-sticker" id="sticker-list"></div> 
+                    </div>
+                </div>
+                <!-- end show-element -->
+
+            </div>
+        </div>
+
+        <!-- share-design-section and footer unchanged -->
+        <section class="share-design-section">
+            <div class="title-box">
+                <div class="hashtag-all">
+                    <i class="fa-solid fa-pen"></i>
+                    <h4>
+                        <span>#MyColorMyStep </span>
+                        <span>#PastelPopStyle </span>
+                        <span>#Splash&Sole </span>
+                        <span>#MadeByMyShoes </span>
+                        <span>#MixMatchMove </span>
+                        <span>#PaintYourStep </span>
+                    </h4>
+                </div>
+            </div>
+
+            <div class="pic-container">
+                <div class="line1">
+                    <div class="pic1">
+                        <img src="img/share1-design-page.png" alt="">
+                        <div class="overlay">
+                            <p>@kickmebaby</p>
+                            <p1>2.4K Followers   20K♥</p1>
+                        </div>
+                    </div>
+
+                    <div class="pic2">
+                        <img src="img/share2-design-page.png" alt="">
+                        <div class="overlay">
+                            <p>@studio.sole</p>
+                            <p1>1.1K Followers   50K♥</p1>
+                        </div>
+                    </div>
+
+                    <div class="pic3">
+                        <img src="img/share3-design-page.png" alt="">
+                        <div class="overlay">
+                            <p>@thecustomstep</p>
+                            <p1>3.7K Followers   1.1M♥</p1>
+                        </div>
+                    </div>
+                </div>
+                <div class="line2">
+                    <div class="pic4">
+                        <img src="img/share4-design-page.png" alt="">
+                        <div class="overlay">
+                            <p>@lineandsole</p>
+                            <p1>1.4K Followers   7.8K♥</p1>
+                        </div>
+                    </div>
+
+                    <div class="pic5">
+                        <img src="img/share5-design-page.png" alt="">
+                        <div class="overlay">
+                            <p>@paintmywalk</p>
+                            <p1>6.2K Followers   20K♥</p1>
+                        </div>
+                    </div>
+
+                    <div class="pic6">
+                        <img src="img/share6-design-page.png" alt="">
+                        <div class="overlay">
+                            <p>@madeinstep</p>
+                            <p1>8.6K Followers   3K♥</p1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="share-detail-container">
+                <span>ออกแบบสร้างสรรค์รองเท้าผ้าใบของคุณ
+                    <br>แล้วแชร์ไอเดียสุดเจ๋งให้โลก 🌏     
+                    <br>ได้รับรู้กันเถอะ!
+                </span>
+                <button>แชร์เลย</button>
+                <img src="img/profile-homepage-brush.png" alt="">
+            </div>
+        </section>
+
+        <section class="footer-section">
+            <div class="left-box">
+                <img src="img/footer_logo.png" alt="">
+                <div class="footer-detail">
+                    <span>
+                        แบรนด์รองเท้าผ้าใบที่มอบอิสระในการสร้างสรรค์ให้กับคุณ ไม่ว่าจะเป็นการสาดสี<br>
+                        หรือการแต่งแต้มลวดลายได้อย่างอิสระ มาสร้างรองเท้าคู่โปรดที่หนึ่งเดียวในโลกด้วยกันเถอะ!
+                    </span>
+                </div>
+                <div class="quick-link">
+                    <a href="index.html">·หน้าแรก</a>
+                    <a href="design.html">·ออกแบบรองเท้า</a>
+                    <a href="#">·คอลเลคชัน/สินค้า</a>
+                    <a href="#">·วิธีการสั่งซื้อ</a>
+                    <a href="#">·คำถามที่พบบ่อย</a>
+                    <a href="#">·ติดต่อเรา</a>
+                    <a href="#">·นโยบายการคืนสินค้า</a>
+                    <a href="#">·นโยบายความเป็นส่วนตัว</a>
+                </div>
+            </div>
+
+            <div class="right-box">
+                <div class="contact">
+                    <h3>ติดต่อ</h3>
+                    <span class="location">
+                        ที่อยู่: บริษัท Splash&Sole จำกัด 123/45<br>
+                        ถนนสุขสวัสดิ์ แขวงบางโพงพาง เขตยานนาวา<br>
+                        กรุงเทพมหานคร 10120 ประเทศไทย
+                        <br>
+                        <br>
+                        โทรศัพท์: 02-123-4567<br>
+                        อีเมล: contact@Splash&Sole.com
+                    </span>
+                </div>
+                <div class="social-media">
+                    <h3>ติดตามข่าวสาร</h3>
+                    <span>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-tiktok"></i>
+                    </span>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <i class="fa-solid fa-copyright"></i>
+                <span>2025 สแปรชแอนด์โซล. เติมสีสันให้ทุกก้าว - สงวนลิขสิทธิ์.</span>
+                <div class="go-to-top">
+                    <a href="#">
+                        <i class="fa-solid fa-arrow-up"></i>
+                        <span>ไปด้านบน</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="design-script.js" defer></script>
+</body>
+</html>

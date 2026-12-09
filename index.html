@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splash&Sole-homePage</title>
+
+    <!-- link favicon -->
+    <link rel="shortcut icon" href="img/logo-icon.png" type="image/x-icon">
+
+    <!-- link css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- link font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&family=Pacifico&family=Rubik+Dirt&display=swap" rel="stylesheet">
+    
+    <!-- link font-awesome -->
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css' integrity='sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==' crossorigin='anonymous'/>
+
+    <!-- link boxicon -->
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'></head>
+
+</head>
+<body>
+    <div class="wrapper">
+        <header class="nav-bar">
+                <div class="navbar-container">
+                    <div class="nav-bar-left">
+                        <a href="index.html"><img src="img/new-ver-logo12.png" alt=""></a>
+                    </div>
+                    <div class="nav-bar-center">
+                        <div class="nav-menu" data-dropdown="all">
+                            <h3 class="active">หน้าร้าน</h3>
+                            <i class='bxr  bx-caret-down'  ></i>
+                            <div class="dropdown">
+                                <a href="#">สินค้าทั้งหมด</a>
+                                <a href="design.html">ออกแบบ</a>
+                                <a href="#">คอลเลคชัน</a>
+                                <a href="#">โปรโมชัน</a>
+                            </div>
+                        </div>
+                        <div class="nav-menu" data-dropdown="design">
+                            <h3>เกี่ยวกับเรา</h3>
+                            <i class='bxr  bx-caret-down'  ></i> 
+                            <div class="dropdown">
+                                <a href="#">เรื่องราว</a>
+                                <a href="#">วัสดุ, วิธีการผลิต</a>
+                                <a href="#">แรงบันดาลใจ</a>
+                            </div>
+                        </div>
+                        <div class="nav-menu" data-dropdown="about">
+                            <h3>ช่วยเหลือ</h3>
+                            <i class='bxr  bx-caret-down'  ></i> 
+                            <div class="dropdown">
+                                <a href="#">วิธีการสั่งซื้อ</a>
+                                <a href="#">วิธีการออกแบบ</a>
+                                <a href="#">ตารางไซส์</a>
+                                <a href="#">การจัดส่ง/คืนสินค้า</a>
+                                <a href="#">คำถามที่พบบ่อย</a>
+                                <a href="#">ติดต่อเรา</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav-bar-right">
+                        <div class="nav-icon">
+                            <i class="fa-solid fa-magnifying-glass" id="search-toggle"></i>
+                            <i class="fa-regular fa-heart"></i>
+                            <i class="fa-solid fa-user" id="profile-toggle"></i>
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                    </div>
+                    <div id="search-box" class="slide-box">
+                        <input type="text" placeholder="ค้นหา..." id="search-input">
+                        <button id="search-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+
+                    <div id="profile-box" class="slide-box">
+                        <div class="login-container">
+                            <h2>เข้าสู่ระบบ</h2>
+                            <div class="tab-container">
+                                <button class="tab active" id="login-tab">เข้าสู่ระบบ</button>
+                                <button class="tab" id="signup-tab">สมัครบัญชี</button>
+                            </div>
+
+                            <form id="login-form" class="form active">
+                                <input type="email" placeholder="อีเมล" required>
+                                <input type="password" placeholder="รหัสผ่าน" required>
+                                <a href="#" class="forgot">ลืมรหัสผ่าน?</a>
+                                <button type="submit" class="btn">เข้าสู่ระบบ</button>
+                                <p class="bottom-text">ยังไม่มีบัญชี<a href="#" id="to-signup">สมัครบัญชี</a></p>
+                            </form>
+
+                            <form id="signup-form" class="form">
+                                <input type="text" placeholder="ชื่อผู้ใช้" required>
+                                <input type="email" placeholder="อีเมล" required>
+                                <input type="password" placeholder="รหัสผ่าน" required>
+                                <button type="submit" class="btn">สมัครบัญชี</button>
+                                <p class="bottom-text">มีบัญชีอยู่แล้ว? <a href="#" id="to-login">เข้าสู่ระบบ</a></p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+        </header>
+        <!-- header nav-bar -->
+
+        <section class="hero-section">
+            <div class="hero-base-bg"></div>
+            
+            <div class="hero-bg">
+                <div class="hero-shoes-text-bg">
+                    <h1>Splash&Sole</h1>
+                </div>
+                <div class="hero-rainbow">
+                    <img src="img/hero-rainbow.png" alt="">
+                </div>
+            </div>
+            <div class="hero-price">
+                <img src="img/hero-price.png" alt="">
+            </div>
+            <div class="hero-white-shoe">
+                <img src="img/hero-image1.png" class="show" alt="">
+                <img src="img/hero-image2.png" class="show" alt="">
+                <img src="img/hero-image3.png" class="show" alt="">
+                <img src="img/hero-image4.png" class="show" alt="">
+                <img src="img/hero-image5.png" class="show" alt="">
+                <img src="img/hero-image6.png" class="show" alt="">
+                <img src="img/hero-image7.png" class="default" alt="">
+            </div>
+            <div class="hero-concept">
+                <span style="animation-delay: 0s">Y</span>
+                <span style="animation-delay: 0.1s">o</span>
+                <span style="animation-delay: 0.2s">u</span>
+                <span style="animation-delay: 0.3s">r </span>
+                <span style="animation-delay: 0.4s">s</span>
+                <span style="animation-delay: 0.5s">t</span>
+                <span style="animation-delay: 0.6s">e</span>
+                <span style="animation-delay: 0.7s">p</span>
+                <span style="animation-delay: 0.8s">, </span>
+                <span style="animation-delay: 0.9s">Y</span>
+                <span style="animation-delay: 1s">o</span>
+                <span style="animation-delay: 1.1s">u</span>
+                <span style="animation-delay: 1.2s">r</span>
+                <span style="animation-delay: 1.3s">s</span>
+                <span style="animation-delay: 1.4s">t</span>
+                <span style="animation-delay: 1.5s">y</span>
+                <span style="animation-delay: 1.6s">l</span>
+                <span style="animation-delay: 1.7s">e</span>
+                <span style="animation-delay: 2s" class="late">!</span>
+            </div>
+
+            <div class="hero-button">
+                <div class="hero-button-left">
+                    <i class='bxr  bx-rainbow'  ></i> 
+                    <h3>ช้อปสินค้า</h3>
+                </div>
+                <div class="hero-button-right">
+                    <i class='bxr  bx-rainbow'  ></i> 
+                    <a href="design.html"><h3>ออกแบบเลย</h3></a>
+                </div>
+            </div>
+        </section>
+        <!-- hero-section -->
+
+        <section class="slider-text">
+            <div class="slider-text-container">
+                <span>
+                    <i class='bxr bx-florist'></i> 
+                    เปิดตัวแล้ว! Custom Sneaker Canvas สำหรับคุณ | มาลองเล่นเครื่องมือสาดสี ดีไซน์รองเท้าในแบบฉบับของคุณเอง เพื่อสร้างรองเท้าคู่เดียวในโลก สนุกกับการออกแบบไม่จำกัดจินตนาการ | ลองเลยที่นี่ แล้วค้นพบสไตล์ที่เป็นตัวคุณจริง ๆ!
+                    <i class='bxr bx-florist'></i> 
+                </span>
+                <span>
+                    <i class='bxr bx-florist'></i> 
+                    เปิดตัวแล้ว! Custom Sneaker Canvas สำหรับคุณ | มาลองเล่นเครื่องมือสาดสี ดีไซน์รองเท้าในแบบฉบับของคุณเอง เพื่อสร้างรองเท้าคู่เดียวในโลก สนุกกับการออกแบบไม่จำกัดจินตนาการ | ลองเลยที่นี่ แล้วค้นพบสไตล์ที่เป็นตัวคุณจริง ๆ!
+                    <i class='bxr bx-florist'></i> 
+                </span>
+            </div>
+        </section>
+
+        <!-- slider-text -->
+
+        <section class="how-to-section">
+            <div class="how-to-top-container">
+                <div class="how-to-title-container">
+                    <h1>Create your own style</h1>
+                    <div class="how-to-button-right">
+                        <a href="design.html"><h3>ออกแบบเลย</h3></a>
+                    </div>
+                    <svg viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#F49AC1"/>
+                                <stop offset="50%" stop-color="#EDD900"/>
+                                <stop offset="100%" stop-color="#0092CB"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="300" y="140" font-size="72" font-family="Itim" fill="none" stroke="url(#grad)" stroke-width="3" letter-spacing="-2">
+                            ออกแบบง่าย ๆ กับ 3 สไตล์รองเท้า
+                        </text>
+                    </svg>
+                </div>
+            </div>
+            <div class="shoe-card-container">
+                <a href="design.html">
+                    <div class="card1 card">
+                        <div class="card1-content content">
+                            <img src="img/shoe-low-top.png" class="img1" alt="">
+                            <div class="card-title"><h1>L<br>O<br>W<br>-<br>T<br>O<br>P</h1></div>
+                            <span>ใส่สบาย คล่องตัว<br>เหมาะกับทุกลุคในทุกวัน</span>
+                            <img src="img/rainbow-heart-yellow.png"  class="rainbow-how-to" alt="">
+                        </div>
+                    </div>
+                </a>
+
+                <a href="design.html"></a>
+                    <div class="card2 card">
+                        <div class="card2-content content">
+                            <img src="img/shoe-high-top.png" class="img2" alt="">
+                            <div class="card-title"><h1>H<br>I<br>G<br>H<br>-<br>T<br>O<br>P</h1></div>
+                            <span>เท่ในทุกก้าว เด่นชัด<br>ทุกสไตล์ ลุคเก๋ไม่ซ้ำใคร</span>
+                            <img src="img/rainbow-heart-blue.png" class="rainbow-how-to" alt="">
+                        </div>
+                    </div>
+                </a>
+
+                <a href="design.html"></a>
+                    <div class="card3 card">
+                        <div class="card3-content content">
+                            <img src="img/shoe-slip-on.png" class="img3" alt="">
+                            <div class="card-title"><h1>S<br>L<br>I<br>P<br>-<br>O<br>N</h1></div>
+                            <span>สวมง่าย ใส่ได้ทุกที่<br>ลุยได้ทุกสถานการณ์</span>
+                            <img src="img/rainbow-heart-pink.png" class="rainbow-how-to" alt="">
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="3step-title">
+                <svg viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#F49AC1"/>
+                                <stop offset="50%" stop-color="#EDD900"/>
+                                <stop offset="100%" stop-color="#0092CB"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="3" y="140" font-size="72" font-family="Itim" fill="none" stroke="url(#grad)" stroke-width="3" letter-spacing="-2">
+                            ใน 3 ขั้นตอน
+                        </text>
+                </svg>
+            </div>
+            <div class="_3step-container">
+                <div class="container1">
+                    <div class="container1-hover">
+                        <span>
+                            เลือกรูปทรงรองเท้าที่ใช่ ไม่ว่าจะเป็น Low Top, High Top หรือ Slip on
+                            เพียงเลือกรุ่น สีพื้น และวัสดุที่ชอบ จากนั้นเตรียมพื้นที่ผ้าใบสำหรับสร้างลวดลายของคุณได้เลย
+                            <br>
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                        </span>
+                    </div>
+                    
+                        <div class="number number1">
+                            <h1>1</h1>
+                        </div>
+                    <div class="content1">
+                        <img src="img/drop1.png" class="drop">
+                        <img src="img/how-to-1.png" class="how-to">
+                        <h2>เลือกสไตล์รองเท้า</h2>
+                    </div>
+                </div>
+                
+                <div class="container2">
+                    <div class="container2-hover">
+                        <span>
+                            ใช้เครื่องมือเพื่อสร้างลวดลายในแบบของคุณ
+                            <br>
+                            · ระบายสีในแต่ละส่วนของรองเท้า
+                            <br>
+                            · ใส่สติ๊กเกอร์และลวดลายสำเร็จรูป
+                            <br>
+                            · เพิ่มข้อความหรือลายเซ็นของคุณเอง
+                            <br>
+                            *ทุกการแต่งแต้มจะปรากฏบนรองเท้าแบบเรียลไทม์ ให้คุณเห็นผลทันที
+                            <br>
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                        </span>
+                    </div>
+
+                    <div class="number number2">
+                        <h1>2</h1>
+                    </div>
+                    <div class="content2">
+                        <img src="img/drop2.png" class="drop">
+                        <img src="img/how-to-2.png" class="how-to">
+                        <h2>สาดสี ใส่ลวดลาย</h2>
+                    </div>
+                </div>
+
+                <div class="container3">
+                    <div class="container3-hover">
+                        <span>
+                            เมื่อออกแบบเสร็จแล้ว อย่าลืมตรวจสอบรายละเอียดให้ครบ — สีตรงหรือไม่, ลายวางตรงมุมที่ต้องการหรือเปล่า
+                            หากพอใจแล้ว กดบันทึก แล้วสั่งทำจริง เพื่อรับรองเท้าในแบบเดียวบนโลก!
+                            <br>
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                            <i class='bxr  bx-flower-alt-2'  ></i> 
+                        </span>
+                    </div>
+
+                    <div class="number number3">
+                        <h1>3</h1>
+                    </div>
+                    <div class="content3">
+                        <img src="img/drop3.png" class="drop">
+                        <img src="img/how-to-3.png" class="how-to">
+                        <h2>ดูพรีวิวและสั่งซื้อ</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- how-to-section -->
+
+        <section class="banner-section">
+            <div class="banner-container">
+                <h1>-NEW COLLECTION!-</h1>
+                <div class="arrow-slider-collection">
+                    <i class="bxr bx-caret-left"></i>
+                    <i class="bxr bx-caret-right"></i>
+                </div>
+                <div class="name-banner">
+                    <img src="img/name-new-collection.png" alt="">
+                </div>
+                <div class="price-banner">
+                    <img src="img/price-new-collection.png" alt="">
+                </div>
+                <div class="rainbow-banner">
+                    <img src="img/rainbow-new-collection.png" alt="">
+                </div>
+                <div class="shoes-banner">
+                    <img src="img/shoe-new-collection.png" alt="">
+                </div>
+                <div class="shoe-tag">
+                        <img src="img/tag-new-collection.png" alt="">
+                </div>
+                <div class="see-collection">
+                    <h3>ช้อปคอลเลคชันนี้</h3>
+                </div>
+                <div class="detail-banner">
+                    <h2>"เติมสีสันให้ทุกวัน ด้วยรองเท้าคู่ใหม่สุดครีเอทีฟ"</h2>
+                </div>
+            </div>
+        </section>
+        <!-- banner-section -->
+
+        <section class="category-section">
+            <div class="category-container">
+                <div class="toddler">
+                    <h1>TODDLER-</h1>
+                    <div class="collection toddler-collection">
+                        <div class="toddler-tag">
+                            <img src="img/tag-toddler.png" alt="">
+                        </div>
+                        <div class="toddler-shoe">
+                            <img src="img/toddler-shoe.png" alt="">
+                        </div>
+                        <div class="pink-rainbow">
+                            <img src="img/rainbow-toddler.png" alt="">
+                        </div>
+                        <div class="toddler-detail-container">
+                            <h2>รองเท้าเบา ใส่ง่าย เดินสบาย<br>
+                                ดีไซน์น่ารัก สีสันสดใส<br>
+                                พร้อมลุยกับเจ้าตัวเล็ก
+                            </h2>
+                            <span>เริ่มต้นราคา <h4>899 บาท</h4><br>
+                                พิเศษ <h4>799 บาท</h4>สำหรับสมาชิก
+                            </span>
+                        </div>
+                        <div class="toddler-button">
+                            <h2>ช้อปเลย</h2>
+                        </div>
+                        <div class="bottom-box"></div>
+                    </div>
+                </div>
+
+                <div class="kids">
+                    <h1>-KIDS</h1>
+                    <div class="collection kids-collection">
+                        <div class="kids-tag">
+                            <img src="img/tag-kids.png" alt="">
+                        </div>
+                        <div class="kids-shoe">
+                            <img src="img/kids-shoe.png" alt="">
+                        </div>
+                        <div class="yellow-rainbow">
+                            <img src="img/rainbow-kids.png" alt="">
+                        </div>
+                        <div class="kids-detail-container">
+                            <h2>วิ่งเล่นคล่อง สนุกทุกกิจกรรม <br>
+                                สีสันโดนใจเติมเต็มความซน<br>
+                                ให้ทุกวันสดใสกว่าเดิม
+                            </h2>
+                            <span>เริ่มต้นราคา<h4>1250 บาท</h4> 
+                                <br>พิเศษ <h4>1099 บาท</h4>สำหรับสมาชิก
+                            </span>
+                        </div>
+                        <div class="kids-button">
+                            <h2>ช้อปเลย</h2>
+                        </div>
+                        <div class="bottom-box"></div>
+                    </div>
+                </div>
+
+                <div class="adults">
+                    <h1>ADULTS-</h1>
+                    <div class="collection adults-collection">
+                        <div class="adults-tag">
+                            <img src="img/tag-adults.png" alt="">
+                        </div>
+                        <div class="adults-shoe">
+                            <img src="img/adults-shoe.png" alt="">
+                        </div>
+                        <div class="blue-rainbow">
+                            <img src="img/rainbow-adults.png" alt="">
+                        </div>
+                        <div class="adults-detail-container">
+                            <h2>แมทช์ง่าย ใส่สบาย<br>
+                                พร้อมให้คุณก้าวอย่างมั่นใจ
+                            </h2>
+                            <span>เริ่มต้นราคา <h4>1699 บาท</h4><br>
+                                พิเศษ <h4>1599 บาท</h4>สำหรับสมาชิก
+                            </span>
+                        </div>
+                        <div class="adults-button">
+                            <h2>ช้อปเลย</h2>
+                        </div>
+                        <div class="bottom-box"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-pattern"></div>
+        </section>
+        <!-- category-section -->
+
+        <section class="hithot-section">
+            <div class="hithot-all-container">
+                <div class="hithot-left-container">
+                    <div class="detail-container">
+                        <svg viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#0099D8"/>
+                                    <stop offset="100%" stop-color="#E40361"/>
+                                </linearGradient>
+                            </defs>
+                                <text x="0" y="140" font-size="140" font-family="Itim" fill="none" stroke="url(#grad2)" stroke-width="6" letter-spacing="-2">
+                                    รุ่น Hit ราคา Hot 
+                                </text>
+                        </svg>
+                        <i class='bxr  bxs-fire bx-rotate-90 bx-flip-horizontal'  ></i> 
+                        <span>เลือกดีไซน์ที่คุณตามหาในราคาที่ร้อนแรงกว่า</span>
+                        <div class="shop-deal-button">
+                            <h2>ช้อปดีลนี้</h2>
+                        </div>
+                    </div>
+                    <img src="img/shoe-hithot.png" alt="">
+                </div>
+                <div class="hithot-right-container">
+                    <div class="sale-box">
+                        <h2>SALE</h2>
+                        <hr class="hr1">
+                        <div class="inner-sale-box">
+                            <div class="left">
+                                <h3>ลดแรงสูงสุด</h3>
+                                <h1>70%</h1>
+                                <h2>*เฉพาะรุ่นที่ร่วมรายการ</h2>
+                            </div>
+                            <div class="right">
+                                <span>
+                                    ·Splash One<br>
+                                    ·Street Pop<br>
+                                    ·Pure Step<br>
+                                    ·Canvas Beat<br>
+                                    ·Color Rush<br>
+                                </span>
+                            </div>
+                        </div>
+                        <hr class="hr2">
+                    </div>
+                </div>
+                <div class="hithot-floor"></div>
+            </div>
+        </section>
+        <!-- hithot section -->
+
+        <section class="share-section">
+            <div class="title-box">
+                <h1>SHARE YOUR STYLE</h1>
+                <div class="hashtag-all">
+                    <i class="fa-solid fa-pen"></i>
+                    <h4>
+                        <span>#MyColorMyStep </span>
+                        <span>#PastelPopStyle </span>
+                        <span>#Splash&Sole </span>
+                        <span>#MadeByMyShoes </span>
+                        <span>#MixMatchMove </span>
+                        <span>#PaintYourStep </span>
+                    </h4>
+                </div>
+                <hr>
+            </div>
+
+            <div class="left-post">
+                <h2 class="trending">TRENDING NOW</h2>
+                <div class="slider" id="slider">
+                    <div class="post-container1">
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/B7SYMJBJFsh/?igsh=MXYzcHYzZHUxb3BveQ=="
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/DBtN9oVSiH5/?igsh=MWxobDNkazVpcTJwdQ=="
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/Bh_nd6ohl9N/?igsh=MzRyazFydTQxeDlk"
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/CUrMUM_l4rM/?igsh=dmU3djM5c2llbWpp"
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                    </div>
+                    
+                    <div class="post-container2">
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/C4D8TvPugMl/?igsh=amp3ZnRoYmU0eGty"
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/C56BxgpScDN/?igsh=MTZpbTBlZ3lraXMxNg=="
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/C4RPyyFr562/?igsh=MWhscWVpY3U1NmV5dg=="
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/DPWPVPQD_bF/?igsh=MTRwbzU0enMzZDhkbw=="
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                    </div>
+
+                    <div class="post-container3">
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/DJlhlYiT4Rx/?igsh=d2U1c2xtNTZ2eWQ1"
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/DD7LsXmyuir/?igsh=NHJmNXloN28waTZi"
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/DDFL_XCxDCv/?igsh=MXQyYndyNDhqdW9yYw=="
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+
+                        <div class="post">
+                            <blockquote class="instagram-media" 
+                            data-instgrm-permalink="https://www.instagram.com/p/DBOM-1NTeuE/?igsh=eGoyN2IwNDJ0NDQ4"
+                            data-instgrm-version="14">
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <div class="scroll-button">
+                    <div class="btn btn1 active" data-index="0"></div>
+                    <div class="btn btn2" data-index="1"></div>
+                    <div class="btn btn3" data-index="2"></div>
+                </div>
+                <h3>ดูโพสต์ทั้งหมด</h3>
+            </div>
+
+            <script async src="//www.instagram.com/embed.js"></script>
+
+            
+
+            <div class="right-post">
+                <div class="top-section">
+                    <img src="img/profile-homepage-writing.png" alt="profile" class="profile-pic">
+                    <input type="text" placeholder="ชื่อ" class="name-input">
+                    <i class='bxr  bxs-image-plus'  ></i> 
+                </div>
+                <div class="message-box">
+                    <textarea placeholder="ข้อความ"></textarea>
+                    <img src="img/profile-homepage-brush.png" alt="brush" class="brush-icon">
+                </div>
+                <button class="post-btn"><span>โพสต์</span></button>
+            </div>
+        </section>
+        <!-- share section -->
+
+        <section class="shops-section">
+            <div class="shops-container">
+                <h1>SHOPS</h1>
+                <i class="fa-solid fa-brush"></i>
+            </div>
+            <div class="shop-card-container">
+
+                <div class="left-card">
+                    <i class='bxr  bxs-sneaker bx-flip-horizontal'  ></i> 
+                    <i class='bxr  bxs-sneaker'  ></i>  
+                    <div class="inner-left-card">
+                        <h3>Central World</h3>
+                        <span class="where">(ชั้น 3 โซน Beacon)</span>
+                        <div class="shops-img">
+                            <span>ดูรายละเอียดเพิ่มเติม</span>
+                            <img src="img/shop1.png" alt="">
+                        </div>
+
+                        <div class="inner-detail">
+                            <div class="location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>เลขที่ 999/9 ถนนพระราม 1 
+                                    <br>แขวงปทุมวัน เขตปทุมวัน 
+                                    <br>กรุงเทพฯ 10330</span>
+                            </div>
+                            <div class="time">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>เปิดทุกวัน 10:00 - 22:00 น.</span>
+                            </div>
+                            <div class="tel">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>02-001-2345 หรือ
+                                    <br>095-123-4567</span>
+                            </div>
+                            <a href="https://www.google.com/maps/@12.656177,99.8683182,12z?entry=ttu&g_ep=EgoyMDI1MDkyOC4wIKXMDSoASAFQAw%3D%3D">
+                                <div class="map">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <span>ดูแผนที่</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <h1>Central World</h1>
+                </div>
+
+                <div class="center-card">
+                    <i class='bxr  bxs-sneaker bx-flip-horizontal'  ></i> 
+                    <i class='bxr  bxs-sneaker'  ></i>
+                    <div class="inner-left-card">
+                        <h3>Siam Square</h3>
+                        <span class="where">(ซอย 5 ใกล้ BTS สยาม)</span>
+                        <div class="shops-img">
+                            <span>ดูรายละเอียดเพิ่มเติม</span>
+                            <img src="img/shops-2.png" alt="">
+                        </div>
+
+                        <div class="inner-detail">
+                            <div class="location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>สยามสแควร์ เขตปทุมวัน 
+                                    <br>กรุงเทพฯ 10330</span>
+                            </div>
+                            <div class="time">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>เปิดทุกวัน 10:00 - 22:00 น.</span>
+                            </div>
+                            <div class="tel">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>02-218-9853 หรือ
+                                    <br>095-123-456
+                                </span>
+                            </div>
+                            <a href="https://www.google.com/maps/@12.656177,99.8683182,12z?entry=ttu&g_ep=EgoyMDI1MDkyOC4wIKXMDSoASAFQAw%3D%3D">
+                                <div class="map">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <span>ดูแผนที่</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <h1>Siam Square</h1>
+                </div>
+
+                <div class="right-card">
+                    <i class='bxr  bxs-sneaker bx-flip-horizontal'  ></i> 
+                    <i class='bxr  bxs-sneaker'  ></i>
+                    <div class="inner-left-card">
+                        <h3>Terminal 21 Asok</h3>
+                        <span class="where">(ชั้น M โซน Tokyo)</span>
+                        <div class="shops-img">
+                            <span>ดูรายละเอียดเพิ่มเติม</span>
+                            <img src="img/shop3.png" alt="">
+                        </div>
+
+                        <div class="inner-detail">
+                            <div class="location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>88 ซอยสุขุมวิท 19 
+                                    <br>แขวงคลองเตยเหนือ เขตวัฒนา 
+                                    <br>กรุงเทพฯ 10110</span>
+                            </div>
+                            <div class="time">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>เปิดทุกวัน 10:00 - 22:00 น.</span>
+                            </div>
+                            <div class="tel">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>02-108-0888 หรือ
+                                    <br>095-123-4567</span>
+                            </div>
+                            <a href="https://www.google.com/maps/@12.656177,99.8683182,12z?entry=ttu&g_ep=EgoyMDI1MDkyOC4wIKXMDSoASAFQAw%3D%3D">
+                                <div class="map">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <span>ดูแผนที่</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <h1>Terminal 21</h1>
+                </div>
+            </div>
+        </section>
+        <!-- shops section -->
+
+        <section class="contact-subscribe-section">
+            <div class="left-contact-container">
+                <div class="contact-box">
+                    <h1>CONTACT-US</h1>
+                    <div class="set">
+                        <div class="placeholder-set1">
+                        <input id="put-contact" type="contact" placeholder="ชื่อ" required>
+                        <input id="put-contact" type="contact" placeholder="นามสกุล" required>
+                        </div>
+                        <div class="placeholder-set2">
+                            <div class="drop-down">
+                                <select id="contact-select">
+                                    <option selected disabled>เลือกหัวข้อการติดต่อ</option>
+                                    <option>FAQ</option>
+                                    <option>สอบถามทั่วไป</option>
+                                    <option>บริการลูกค้า</option>
+                                    <option>แจ้งปัญหา</option>
+                                    <option>ร่วมงานกับเรา</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="placeholder-set3">
+                            <textarea id="put-message" placeholder="ข้อความ" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-send" aria-label="ส่ง">
+                        ส่ง
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-subscribe-container">
+                <div class="subscribe-box">
+                    <h1>SUBSCRIBE</h1>
+                    <h3>อย่าพลาดทุกการอัปเดตจากเรา! รับข่าวสารเกี่ยวกับ</h3>
+                    <span>· คอลเลกชันใหม่สุดเอ็กซ์คลูซีฟ
+                        <br>· โปรโมชั่นพิเศษเฉพาะสมาชิก
+                        <br>· แรงบันดาลใจในการออกแบบรองเท้า
+                        <br>· ฟีเจอร์ใหม่ ๆ บนระบบออกแบบ Canvas ของเรา
+                        <br>
+                        <br>สมัครเลยวันนี้
+                        <i class="fa-solid fa-envelope"></i>
+                    </span>
+                    <form class="email-field" onsubmit="subscribe(event)">
+                    <input id="email" type="email" placeholder="กรอกอีเมลของคุณ" required>
+                    <button type="submit" class="btn-subscribe" aria-label="ติดตาม">
+                        ติดตาม
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- contact-subscribe section -->
+
+        <section class="footer-section">
+            <div class="left-box">
+                <img src="img/footer_logo.png" alt="">
+                <div class="footer-detail">
+                    <span>
+                        แบรนด์รองเท้าผ้าใบที่มอบอิสระในการสร้างสรรค์ให้กับคุณ ไม่ว่าจะเป็นการสาดสี<br>
+                        หรือการแต่งแต้มลวดลายได้อย่างอิสระ มาสร้างรองเท้าคู่โปรดที่หนึ่งเดียวในโลกด้วยกันเถอะ!
+                    </span>
+                </div>
+                <div class="quick-link">
+                    <a href="index.html">·หน้าแรก</a>
+                    <a href="design.html">·ออกแบบรองเท้า</a>
+                    <a href="#">·คอลเลคชัน/สินค้า</a>
+                    <a href="#">·วิธีการสั่งซื้อ</a>
+                    <a href="#">·คำถามที่พบบ่อย</a>
+                    <a href="#">·ติดต่อเรา</a>
+                    <a href="#">·นโยบายการคืนสินค้า</a>
+                    <a href="#">·นโยบายความเป็นส่วนตัว</a>
+                </div>
+            </div>
+
+            <div class="right-box">
+                <div class="contact">
+                    <h3>ติดต่อ</h3>
+                    <span class="location">
+                        ที่อยู่: บริษัท Splash&Sole จำกัด 123/45<br>
+                        ถนนสุขสวัสดิ์ แขวงบางโพงพาง เขตยานนาวา<br>
+                        กรุงเทพมหานคร 10120 ประเทศไทย
+                        <br>
+                        <br>
+                        โทรศัพท์: 02-123-4567<br>
+                        อีเมล: contact@Splash&Sole.com
+                    </span>
+                </div>
+                <div class="social-media">
+                    <h3>ติดตามข่าวสาร</h3>
+                    <span>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-tiktok"></i>
+                    </span>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <i class="fa-solid fa-copyright"></i>
+                <span>2025 สแปรชแอนด์โซล. เติมสีสันให้ทุกก้าว - สงวนลิขสิทธิ์.</span>
+                <div class="go-to-top">
+                    <a href="#">
+                        <i class="fa-solid fa-arrow-up"></i>
+                        <span>ไปด้านบน</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+    </div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
